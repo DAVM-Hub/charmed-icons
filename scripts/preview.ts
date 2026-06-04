@@ -16,8 +16,12 @@ try {
 	console.info("Generating previews...");
 
 	const allIcons = await readdir("icons");
-	const fileIcons = allIcons.filter(i => !i.startsWith("folder_") && !i.startsWith("_"));
-	const folderIcons = allIcons.filter(i => i.startsWith("folder_") && !i.endsWith("_open.svg"));
+	const fileIcons = allIcons.filter(
+		(i) => !i.startsWith("folder_") && !i.startsWith("_"),
+	);
+	const folderIcons = allIcons.filter(
+		(i) => i.startsWith("folder_") && !i.endsWith("_open.svg"),
+	);
 
 	function iconPath(icon: string, variant: IconVariant) {
 		return `${resolve(join("dist", "themes", variant, "icons", icon))}`;
@@ -68,20 +72,28 @@ try {
 				<body>
 					<div class="container">
 						<div class="grid">
-							${fileIcons.map(i => `
+							${fileIcons
+								.map(
+									(i) => `
 								<div class="icon-block">
 									<img class="icon" src="${iconPath(i, variant)}">
 									${i.slice(0, -4)}
 								</div>
-							`).join("\n")}
+							`,
+								)
+								.join("\n")}
 						</div>
 						<div class="folder-grid">
-							${folderIcons.map(i => `
+							${folderIcons
+								.map(
+									(i) => `
 								<div class="icon-block">
 									<img class="icon" src="${iconPath(i, variant)}">
 									${i.slice(0, -4)}
 								</div>
-							`).join("\n")}
+							`,
+								)
+								.join("\n")}
 						</div>
 					</div>
 				</body>
@@ -91,29 +103,33 @@ try {
 
 	const tmp = await mkdtemp(join(tmpdir(), sep));
 
-	await Promise.all(Object.values(IconVariant).map(async (variant) => {
-		const htmlPath = join(tmp, `${variant}.html`);
-		const screenshotPath = join("assets", `${variant}.webp`) as `${IconVariant}.webp`;
-		await writeFile(htmlPath, generateHtml(variant));
-		const browser = await launch({
-			args: ["--no-sandbox"],
-		});
-		const page = await browser.newPage();
-		await page.goto(join("file:", htmlPath));
-		await page.screenshot({
-			type: "webp",
-			path: screenshotPath,
-			fullPage: true,
-			omitBackground: true,
-		});
-		await browser.close();
-	}));
+	await Promise.all(
+		Object.values(IconVariant).map(async (variant) => {
+			const htmlPath = join(tmp, `${variant}.html`);
+			const screenshotPath = join(
+				"assets",
+				`${variant}.webp`,
+			) as `${IconVariant}.webp`;
+			await writeFile(htmlPath, generateHtml(variant));
+			const browser = await launch({
+				args: ["--no-sandbox"],
+			});
+			const page = await browser.newPage();
+			await page.goto(join("file:", htmlPath));
+			await page.screenshot({
+				type: "webp",
+				path: screenshotPath,
+				fullPage: true,
+				omitBackground: true,
+			});
+			await browser.close();
+		}),
+	);
 
 	await rm(tmp, { recursive: true });
 
 	console.log("Previews generated.");
-}
-catch (error) {
+} catch (error) {
 	console.error("Preview generation failed: ", error);
 	exit(1);
 }

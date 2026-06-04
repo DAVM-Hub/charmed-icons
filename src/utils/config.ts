@@ -1,8 +1,8 @@
-import type { Config } from "~/types";
 import { defu } from "defu";
 import { workspace } from "vscode";
 import { CONFIG_ROOT, ConfigKey } from "~/constants";
 import { defaultConfig } from "~/defaults";
+import type { Config } from "~/types";
 
 export function getConfig(): Partial<Config> {
 	const config = workspace.getConfiguration(CONFIG_ROOT);

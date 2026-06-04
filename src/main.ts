@@ -6,7 +6,7 @@ import { isDefaultConfig } from "./utils/config";
 import { isFreshInstall, promptReload } from "./utils/interactions";
 
 export async function activate(context: ExtensionContext) {
-	if (await isFreshInstall(context) && !isDefaultConfig()) {
+	if ((await isFreshInstall(context)) && !isDefaultConfig()) {
 		await updateThemes(context);
 		await promptReload();
 	}

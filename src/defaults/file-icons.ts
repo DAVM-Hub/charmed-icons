@@ -8,37 +8,85 @@ interface FileIcons {
 
 /// keep-sorted
 export const fileIcons: FileIcons = {
-	"assembly": {
-		extensions: ["asm", "a51", "inc", "nasm", "s", "ms", "agc", "ags", "aea", "argus", "mitigus", "binsource"],
+	assembly: {
+		extensions: [
+			"asm",
+			"a51",
+			"inc",
+			"nasm",
+			"s",
+			"ms",
+			"agc",
+			"ags",
+			"aea",
+			"argus",
+			"mitigus",
+			"binsource",
+		],
+	},
+	astro: {
+		extensions: ["astro"],
+		languages: ["astro"],
 	},
 	"astro-config": {
-		names: ["astro.config.js", "astro.config.mjs", "astro.config.cjs", "astro.config.ts", "astro.config.cts", "astro.config.mts"],
+		names: [
+			"astro.config.js",
+			"astro.config.mjs",
+			"astro.config.cjs",
+			"astro.config.ts",
+			"astro.config.cts",
+			"astro.config.mts",
+		],
 	},
-	"astro": {
-		languages: ["astro"],
-		extensions: ["astro"],
+	audio: {
+		extensions: [
+			"aac",
+			"aiff",
+			"alac",
+			"flac",
+			"m4a",
+			"m4p",
+			"mogg",
+			"mp3",
+			"oga",
+			"opus",
+			"wav",
+			"wma",
+			"wv",
+			"mid",
+			"midi",
+			"ogg",
+		],
 	},
-	"audio": {
-		extensions: ["aac", "aiff", "alac", "flac", "m4a", "m4p", "mogg", "mp3", "oga", "opus", "wav", "wma", "wv", "mid", "midi", "ogg"],
-	},
-	"binary": {
+	binary: {
+		extensions: [
+			"bin",
+			"exe",
+			"msi",
+			"dll",
+			"lib",
+			"so",
+			"dylib",
+			"o",
+			"obj",
+			"a",
+		],
 		languages: ["code-text-binary"],
-		extensions: ["bin", "exe", "msi", "dll", "lib", "so", "dylib", "o", "obj", "a"],
+	},
+	bun: {
+		names: ["bunfig.toml"],
 	},
 	"bun-lock": {
 		names: ["bun.lock", "bun.lockb"],
 	},
-	"bun": {
-		names: ["bunfig.toml"],
+	c: {
+		extensions: ["c", "i", "mi"],
+		languages: ["c"],
 	},
 	"c-header": {
 		extensions: ["h"],
 	},
-	"c": {
-		languages: ["c"],
-		extensions: ["c", "i", "mi"],
-	},
-	"changelog": {
+	changelog: {
 		names: [
 			"changelog",
 			"changelog.md",
@@ -62,17 +110,10 @@ export const fileIcons: FileIcons = {
 			"funding.yml",
 		],
 	},
-	"codeowners": {
+	codeowners: {
 		names: ["codeowners", "owners"],
 	},
-	"config": {
-		languages: [
-			// TODO: design icons for these
-			"editorconfig",
-			"ini",
-			"properties",
-			"spring-boot-properties",
-		],
+	config: {
 		extensions: [
 			"config.json",
 			"config.yaml",
@@ -100,6 +141,13 @@ export const fileIcons: FileIcons = {
 			// TODO: design icons for these
 			"env",
 			"envrc",
+		],
+		languages: [
+			// TODO: design icons for these
+			"editorconfig",
+			"ini",
+			"properties",
+			"spring-boot-properties",
 		],
 		names: [
 			// TODO: design icons for these
@@ -179,35 +227,50 @@ export const fileIcons: FileIcons = {
 			".prettierignore",
 		],
 	},
+	cpp: {
+		extensions: ["cc", "cpp", "cxx", "c++", "cp", "mii", "ii"],
+		languages: ["cpp"],
+	},
 	"cpp-header": {
 		extensions: ["hh", "hpp", "hxx", "h++", "hp", "tcc", "inl"],
 	},
-	"cpp": {
-		languages: ["cpp"],
-		extensions: ["cc", "cpp", "cxx", "c++", "cp", "mii", "ii"],
-	},
-	"cs": {
-		languages: ["csharp"],
+	cs: {
 		extensions: ["cs", "csx", "csharp"],
+		languages: ["csharp"],
 	},
-	"css": {
-		languages: ["css"],
+	css: {
 		extensions: ["css", "css.map", "less"],
+		languages: ["css"],
 	},
-	"csv": {
-		languages: ["csv", "tsv", "psv"],
+	csv: {
 		extensions: ["csv", "tsv", "psv", "xls", "xlsx", "xlsm"],
+		languages: ["csv", "tsv", "psv"],
 	},
-	"dart": {
-		languages: ["dart"],
+	dart: {
 		extensions: ["dart", "freezed.dart", "g.dart"],
+		languages: ["dart"],
 	},
-	"database": {
+	database: {
+		extensions: [
+			"pdb",
+			"sql",
+			"pks",
+			"pkb",
+			"accdb",
+			"mdb",
+			"sqlite",
+			"sqlite3",
+			"pgsql",
+			"postgres",
+			"plpgsql",
+			"psql",
+			"db",
+			"db3",
+			"dat",
+		],
 		languages: ["sql"],
-		extensions: ["pdb", "sql", "pks", "pkb", "accdb", "mdb", "sqlite", "sqlite3", "pgsql", "postgres", "plpgsql", "psql", "db", "db3", "dat"],
 	},
-	"docker": {
-		languages: ["dockerfile", "dockercompose"],
+	docker: {
 		extensions: [
 			"dockerfile",
 			"containerfile",
@@ -218,6 +281,7 @@ export const fileIcons: FileIcons = {
 			"compose.yaml",
 			"compose.yml",
 		],
+		languages: ["dockerfile", "dockercompose"],
 		names: [
 			"dockerfile",
 			"dockerfile.prod",
@@ -323,7 +387,7 @@ export const fileIcons: FileIcons = {
 	"drizzle-orm": {
 		names: ["drizzle.config.ts", "drizzle.config.js"],
 	},
-	"eslint": {
+	eslint: {
 		names: [
 			".eslintignore",
 			".eslintcache,",
@@ -343,21 +407,37 @@ export const fileIcons: FileIcons = {
 			"eslint.config.mts",
 		],
 	},
-	"event": {
+	event: {
 		extensions: ["zap", "blink"],
 	},
-	"font": {
-		extensions: ["woff", "woff2", "ttf", "eot", "suit", "otf", "bmap", "fnt", "odttf", "ttc", "font", "fonts", "sui", "ntf", "mrf"],
+	font: {
+		extensions: [
+			"woff",
+			"woff2",
+			"ttf",
+			"eot",
+			"suit",
+			"otf",
+			"bmap",
+			"fnt",
+			"odttf",
+			"ttc",
+			"font",
+			"fonts",
+			"sui",
+			"ntf",
+			"mrf",
+		],
+	},
+	fortran: {
+		extensions: ["f90", "f95", "f03", "f08"],
 	},
 	"fortran-fixed": {
 		extensions: ["f", "for", "f77"],
 	},
-	"fortran": {
-		extensions: ["f90", "f95", "f03", "f08"],
-	},
-	"git": {
-		languages: ["git", "git-commit", "git-rebase", "ignore"],
+	git: {
 		extensions: ["patch", "gitlab-ci.yml", "gitlab-ci.yaml"],
+		languages: ["git", "git-commit", "git-rebase", "ignore"],
 		names: [
 			".git",
 			".gitignore",
@@ -380,35 +460,52 @@ export const fileIcons: FileIcons = {
 			".gitpod.yml",
 		],
 	},
-	"gleam": {
-		languages: ["gleam"],
+	gleam: {
 		extensions: ["gleam"],
+		languages: ["gleam"],
 		names: ["gleam.toml"],
+	},
+	go: {
+		extensions: [
+			"go",
+			"tmpl",
+			"templ",
+			"gotmpl",
+			"gohtml",
+			"go.tmp",
+			"go.html",
+		],
+		languages: ["go"],
 	},
 	"go-mod": {
 		names: ["go.mod", "go.sum", "go.work", "go.work.sum"],
 	},
-	"go": {
-		languages: ["go"],
-		extensions: ["go", "tmpl", "templ", "gotmpl", "gohtml", "go.tmp", "go.html"],
+	godot: {
+		extensions: ["gd"],
+		languages: ["gdscript"],
 	},
 	"godot-assets": {
-		extensions: ["godot", "tres", "tscn", "gdns", "gdnlib", "gdshader", "gdshaderinc", "gdextension"],
+		extensions: [
+			"godot",
+			"tres",
+			"tscn",
+			"gdns",
+			"gdnlib",
+			"gdshader",
+			"gdshaderinc",
+			"gdextension",
+		],
 		names: [".gdignore", "._sc_", "_sc_"],
 	},
-	"godot": {
-		languages: ["gdscript"],
-		extensions: ["gd"],
-	},
-	"hcl": {
-		languages: ["hcl"],
+	hcl: {
 		extensions: ["hcl"],
+		languages: ["hcl"],
 	},
-	"html": {
-		languages: ["html"],
+	html: {
 		extensions: ["htm", "html", "xhtml", "html_vm", "asp"],
+		languages: ["html"],
 	},
-	"image": {
+	image: {
 		extensions: [
 			"png",
 			"jpeg",
@@ -464,43 +561,60 @@ export const fileIcons: FileIcons = {
 			"icns",
 		],
 	},
-	"java": {
-		languages: ["java"],
+	java: {
 		extensions: ["jar", "java", "class", "jsp"],
+		languages: ["java"],
+	},
+	javascript: {
+		extensions: ["esx", "js", "cjs", "mjs"],
+		languages: ["javascript"],
 	},
 	"javascript-config": {
-		names: ["jsconfig.json"],
 		extensions: ["jsconfig.json", "js.map", "mjs.map", "cjs.map"],
+		names: ["jsconfig.json"],
 	},
-	"javascript": {
-		languages: ["javascript"],
-		extensions: ["esx", "js", "cjs", "mjs"],
-	},
-	"json": {
+	json: {
+		extensions: [
+			"json",
+			"jsonc",
+			"tsbuildinfo",
+			"json5",
+			"jsonl",
+			"ndjson",
+			"hjson",
+			"webmanifest",
+		],
 		languages: ["json", "jsonl", "jsonc", "hjson", "snippets"],
-		extensions: ["json", "jsonc", "tsbuildinfo", "json5", "jsonl", "ndjson", "hjson", "webmanifest"],
-		names: [".jscsrc", ".jshintrc", ".jsbeautifyrc", ".esformatter", "cdp.pid", ".lintstagedrc", ".whitesource"],
+		names: [
+			".jscsrc",
+			".jshintrc",
+			".jsbeautifyrc",
+			".esformatter",
+			"cdp.pid",
+			".lintstagedrc",
+			".whitesource",
+		],
 	},
-	"julia": {
-		languages: ["julia", "juliamarkdown"],
+	julia: {
 		extensions: ["jl"],
+		languages: ["julia", "juliamarkdown"],
 	},
-	"just": {
+	just: {
 		extensions: ["just"],
 		names: ["justfile", ".justfile"],
 	},
-	"key": {
+	key: {
 		extensions: ["pub", "key", "pem", "asc", "gpg", "passwd", "keystore"],
 		names: [".htpasswd"],
 	},
-	"kotlin": {
+	kotlin: {
 		extensions: ["kt", "kts"],
 	},
-	"latex": {
-		languages: ["tex", "doctex", "latex", "latex-expl3"],
+	latex: {
 		extensions: ["tex", "sty", "dtx", "ltx"],
+		languages: ["tex", "doctex", "latex", "latex-expl3"],
 	},
-	"license": {
+	license: {
 		extensions: ["cer", "cert", "crt", "pfx"],
 		names: [
 			"copying",
@@ -535,8 +649,12 @@ export const fileIcons: FileIcons = {
 			"licence.txt",
 		],
 	},
-	"lock": {
+	lock: {
 		extensions: ["lock"],
+	},
+	lua: {
+		extensions: ["lua"],
+		languages: ["lua"],
 	},
 	"lua-config": {
 		names: [
@@ -556,9 +674,9 @@ export const fileIcons: FileIcons = {
 			"js-to-lua.config.js",
 		],
 	},
-	"lua": {
-		languages: ["lua"],
-		extensions: ["lua"],
+	luau: {
+		extensions: ["luau"],
+		languages: ["luau"],
 	},
 	"luau-config": {
 		names: [
@@ -573,35 +691,36 @@ export const fileIcons: FileIcons = {
 	"luau-def": {
 		extensions: ["d.luau", "h.luau"],
 	},
-	"luau": {
-		languages: ["luau"],
-		extensions: ["luau"],
-	},
-	"makefile": {
-		languages: ["makefile"],
+	makefile: {
 		extensions: ["mk"],
+		languages: ["makefile"],
 		names: ["makefile", "gnumakefile", "kbuild"],
 	},
-	"markdown": {
-		languages: ["markdown"],
+	markdown: {
 		extensions: ["md", "markdown", "rst"],
+		languages: ["markdown"],
 	},
-	"markdownx": {
+	markdownx: {
 		extensions: ["mdx"],
 	},
-	"next": {
-		names: ["next.config.js", "next.config.mjs", "next.config.ts", "next.config.mts"],
+	next: {
+		names: [
+			"next.config.js",
+			"next.config.mjs",
+			"next.config.ts",
+			"next.config.mts",
+		],
 	},
-	"nim": {
-		languages: ["nim", "nimble"],
+	nim: {
 		extensions: ["nim", "nims", "nimble", "paths"],
+		languages: ["nim", "nimble"],
 	},
-	"nix": {
-		languages: ["nix"],
+	nix: {
 		extensions: ["nix"],
+		languages: ["nix"],
 		names: ["flake.lock"],
 	},
-	"node": {
+	node: {
 		names: [
 			"package.json",
 			".nvmrc",
@@ -613,16 +732,16 @@ export const fileIcons: FileIcons = {
 			".pnpmfile.cjs",
 		],
 	},
+	npm: {
+		names: [".npmignore", ".npmrc"],
+	},
 	"npm-lock": {
 		names: ["package-lock.json"],
 	},
-	"npm": {
-		names: [".npmignore", ".npmrc"],
-	},
-	"nuxt": {
+	nuxt: {
 		names: [".nuxtignore", ".nuxtrc", "nuxt.config.js", "nuxt.config.ts"],
 	},
-	"odin": {
+	odin: {
 		extensions: ["odin"],
 	},
 	"package-config": {
@@ -656,9 +775,9 @@ export const fileIcons: FileIcons = {
 			"gemfile.lock",
 		],
 	},
-	"pcss": {
-		languages: ["postcss"],
+	pcss: {
 		extensions: ["pcss", "sss"],
+		languages: ["postcss"],
 		names: [
 			"postcss.config.js",
 			"postcss.config.cjs",
@@ -676,77 +795,107 @@ export const fileIcons: FileIcons = {
 			".postcssrc.yml",
 		],
 	},
-	"pdf": {
+	pdf: {
 		extensions: ["pdf"],
 	},
-	"perl": {
+	perl: {
+		extensions: [
+			"pl",
+			"pm",
+			"pod",
+			"t",
+			"psgi",
+			"raku",
+			"rakumod",
+			"rakutest",
+			"rakudoc",
+			"nqp",
+			"p6",
+			"pl6",
+			"pm6",
+		],
 		languages: ["perl", "perl6", "raku"],
-		extensions: ["pl", "pm", "pod", "t", "psgi", "raku", "rakumod", "rakutest", "rakudoc", "nqp", "p6", "pl6", "pm6"],
 	},
-	"php": {
-		languages: ["php"],
+	php: {
 		extensions: ["php", "phtml"],
+		languages: ["php"],
 	},
-	"powershell": {
-		languages: ["bat", "powershell"],
+	powershell: {
 		extensions: ["bat", "cmd", "ps1", "psm1", "psd1", "ps1xml", "psc1", "pssc"],
+		languages: ["bat", "powershell"],
 	},
-	"python": {
-		languages: ["python"],
+	python: {
 		extensions: ["py", "pyc", "pyo", "pyd"],
-		names: ["pyproject.toml", "requirements.txt", "requirements-dev.txt", "requirements-test.txt", ".python-version"],
+		languages: ["python"],
+		names: [
+			"pyproject.toml",
+			"requirements.txt",
+			"requirements-dev.txt",
+			"requirements-test.txt",
+			".python-version",
+		],
+	},
+	react: {
+		extensions: ["jsx"],
+		languages: ["javascriptreact"],
 	},
 	"react-typescript": {
-		languages: ["typescriptreact"],
 		extensions: ["tsx"],
+		languages: ["typescriptreact"],
 	},
-	"react": {
-		languages: ["javascriptreact"],
-		extensions: ["jsx"],
-	},
-	"readme": {
+	readme: {
 		names: ["readme.md", "readme.rst", "readme.txt", "readme"],
+	},
+	roblox: {
+		extensions: ["rbxl", "rbxlx"],
 	},
 	"roblox-config": {
 		extensions: ["project.json", "meta.json", "rbxp"],
 		names: ["asphalt.toml", "tarmac.toml", "mantle.yml", "mantle.yaml"],
 	},
 	"roblox-lock": {
-		extensions: ["rbxl.lock", "rbxlx.lock", "mantle-state.yml", "mantle-state.yaml"],
+		extensions: [
+			"rbxl.lock",
+			"rbxlx.lock",
+			"mantle-state.yml",
+			"mantle-state.yaml",
+		],
 		names: ["asphalt.lock.toml", "tarmac-manifest.toml"],
 	},
 	"roblox-model": {
 		extensions: ["rbxm", "rbxmx", "model.json"],
 	},
-	"roblox": {
-		extensions: ["rbxl", "rbxlx"],
-	},
-	"ruby": {
-		languages: ["ruby"],
+	ruby: {
 		extensions: ["rb", "erb", "rbs"],
+		languages: ["ruby"],
 		names: [".ruby-version"],
 	},
-	"rust-config": {
-		names: ["rustfmt.toml", ".rustfmt.toml", "rust-toolchain.toml", "clippy.toml"],
-	},
-	"rust": {
-		languages: ["rust"],
+	rust: {
 		extensions: ["rs", "ron"],
+		languages: ["rust"],
 	},
-	"scala": {
-		languages: ["scala"],
+	"rust-config": {
+		names: [
+			"rustfmt.toml",
+			".rustfmt.toml",
+			"rust-toolchain.toml",
+			"clippy.toml",
+		],
+	},
+	scala: {
 		extensions: ["scala", "sc"],
+		languages: ["scala"],
 	},
-	"scss": {
-		languages: ["scss", "sass"],
+	scss: {
 		extensions: ["scss", "sass"],
+		languages: ["scss", "sass"],
 	},
-	"security": {
+	security: {
 		names: ["security.md", "security.txt", "security"],
 	},
-	"shell": {
-		languages: ["shellscript", "awk"],
+	shell: {
 		extensions: ["sh", "ksh", "csh", "tcsh", "zsh", "bash", "awk", "fish"],
+		languages: ["shellscript", "awk"],
 		names: [
 			"applypatch-msg",
 			"pre-applypatch",
@@ -767,7 +916,7 @@ export const fileIcons: FileIcons = {
 			"pre-push",
 		],
 	},
-	"storybook": {
+	storybook: {
 		extensions: [
 			"story.svelte",
 			"stories.svelte",
@@ -793,20 +942,25 @@ export const fileIcons: FileIcons = {
 			"storybook.luau",
 		],
 	},
-	"svelte": {
-		languages: ["svelte"],
+	svelte: {
 		extensions: ["svelte"],
-		names: ["svelte.config.js", "svelte.config.ts", "svelte.config.cjs", "svelte.config.mjs"],
+		languages: ["svelte"],
+		names: [
+			"svelte.config.js",
+			"svelte.config.ts",
+			"svelte.config.cjs",
+			"svelte.config.mjs",
+		],
 	},
-	"svg": {
-		languages: ["svg"],
+	svg: {
 		extensions: ["svg"],
+		languages: ["svg"],
 	},
-	"swift": {
-		languages: ["swift"],
+	swift: {
 		extensions: ["swift"],
+		languages: ["swift"],
 	},
-	"tailwind": {
+	tailwind: {
 		names: [
 			"tailwind.js",
 			"tailwind.ts",
@@ -818,9 +972,9 @@ export const fileIcons: FileIcons = {
 			"tailwind.config.mts",
 		],
 	},
-	"terraform": {
-		languages: ["tf"],
+	terraform: {
 		extensions: ["tf", "tf.json", "tfvars", "tfstate", "tfbackend"],
+		languages: ["tf"],
 	},
 	"test-blue": {
 		extensions: [
@@ -895,17 +1049,21 @@ export const fileIcons: FileIcons = {
 			"jest.teardown.jsx",
 		],
 	},
-	"text": {
-		languages: ["plaintext"],
+	text: {
 		extensions: ["txt", "rtf", "doc", "docx"],
+		languages: ["plaintext"],
 	},
-	"todo": {
+	todo: {
 		extensions: ["todo"],
 		names: ["todo.md", "todos.md", "todo.txt", "todos.txt", "todo", "todos"],
 	},
-	"toml": {
-		languages: ["toml"],
+	toml: {
 		extensions: ["toml"],
+		languages: ["toml"],
+	},
+	typescript: {
+		extensions: ["ts", "cts", "mts"],
+		languages: ["typescript"],
 	},
 	"typescript-config": {
 		extensions: ["tsconfig.json"],
@@ -940,11 +1098,7 @@ export const fileIcons: FileIcons = {
 	"typescript-def": {
 		extensions: ["d.ts", "d.cts", "d.mts"],
 	},
-	"typescript": {
-		languages: ["typescript"],
-		extensions: ["ts", "cts", "mts"],
-	},
-	"video": {
+	video: {
 		extensions: [
 			"webm",
 			"mkv",
@@ -970,10 +1124,22 @@ export const fileIcons: FileIcons = {
 		],
 	},
 	"visual-studio": {
+		extensions: [
+			"csproj",
+			"ruleset",
+			"sln",
+			"slnx",
+			"suo",
+			"vb",
+			"vbs",
+			"vcxitems",
+			"vcxitems.filters",
+			"vcxproj",
+			"vcxproj.filters",
+		],
 		languages: ["testOutput", "vb"],
-		extensions: ["csproj", "ruleset", "sln", "slnx", "suo", "vb", "vbs", "vcxitems", "vcxitems.filters", "vcxproj", "vcxproj.filters"],
 	},
-	"vite": {
+	vite: {
 		names: [
 			"vite.config.js",
 			"vite.config.mjs",
@@ -993,13 +1159,21 @@ export const fileIcons: FileIcons = {
 			"vitest.workspace.json",
 		],
 	},
-	"vscode": {
+	vscode: {
+		extensions: [
+			"vsixmanifest",
+			"vsix",
+			"code-workplace",
+			"code-workspace",
+			"code-profile",
+			"code-snippets",
+			".vscode/json",
+		],
 		names: [".vscodeignore"],
-		extensions: ["vsixmanifest", "vsix", "code-workplace", "code-workspace", "code-profile", "code-snippets", ".vscode/json"],
 	},
-	"vue": {
-		languages: ["vue"],
+	vue: {
 		extensions: ["vue"],
+		languages: ["vue"],
 		names: [
 			"vue.config.js",
 			"vue.config.cjs",
@@ -1010,25 +1184,21 @@ export const fileIcons: FileIcons = {
 			".vuerc",
 		],
 	},
+	wally: {
+		names: ["wally.toml"],
+	},
 	"wally-lock": {
 		names: ["wally.lock"],
 	},
-	"wally": {
-		names: ["wally.toml"],
-	},
 	"web-assembly": {
-		languages: ["wasm"],
 		extensions: ["wasm", "wat"],
+		languages: ["wasm"],
 	},
-	"workflow": {
+	workflow: {
+		extensions: ["workflows/yml", "workflows/yaml"],
 		languages: ["github-actions-workflow"],
-		extensions: [
-			"workflows/yml",
-			"workflows/yaml",
-		],
 	},
-	"xml": {
-		languages: ["xml"],
+	xml: {
 		extensions: [
 			"xml",
 			"plist",
@@ -1049,16 +1219,14 @@ export const fileIcons: FileIcons = {
 			"xaml",
 			"axaml",
 		],
+		languages: ["xml"],
 		names: [".htaccess"],
 	},
-	"yaml": {
-		languages: ["yaml", "spring-boot-properties-yaml"],
+	yaml: {
 		extensions: ["yml", "yaml"],
+		languages: ["yaml", "spring-boot-properties-yaml"],
 	},
-	"yarn-lock": {
-		names: ["yarn.lock"],
-	},
-	"yarn": {
+	yarn: {
 		names: [
 			".yarnrc",
 			".yarnclean",
@@ -1069,10 +1237,13 @@ export const fileIcons: FileIcons = {
 			"yarn.config.cjs",
 		],
 	},
-	"zig": {
+	"yarn-lock": {
+		names: ["yarn.lock"],
+	},
+	zig: {
 		extensions: ["zig"],
 	},
-	"zip": {
+	zip: {
 		extensions: [
 			"7z",
 			"arj",
