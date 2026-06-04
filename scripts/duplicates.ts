@@ -6,7 +6,9 @@ const fileExtensionCounts: Record<string, number> = {};
 const fileNameCounts: Record<string, number> = {};
 const folderNameCounts: Record<string, number> = {};
 
-for (const { languages = [], extensions = [], names = [] } of Object.values(fileIcons)) {
+for (const { languages = [], extensions = [], names = [] } of Object.values(
+	fileIcons,
+)) {
 	for (const language of languages) {
 		languageCounts[language] = (languageCounts[language] ?? 0) + 1;
 	}
@@ -26,10 +28,7 @@ for (const names of Object.values(folderIcons)) {
 
 let passed = true;
 
-function checkDuplicates(
-	counts: Record<string, number>,
-	type: string,
-) {
+function checkDuplicates(counts: Record<string, number>, type: string) {
 	for (const [key, count] of Object.entries(counts)) {
 		if (count > 1) {
 			console.error(`Duplicate ${type} found: ${key} (${count})`);
@@ -45,8 +44,7 @@ checkDuplicates(folderNameCounts, "folder name");
 
 if (passed) {
 	console.log("No duplicates found.");
-}
-else {
+} else {
 	console.error("Duplicates found. Please check the console output.");
 	process.exit(1);
 }
