@@ -5,7 +5,12 @@ import { IconVariant } from "~/constants";
 import { createTheme } from "~/themes";
 import type { IconDefinitions } from "~/types";
 import type { Palette } from "./palettes";
-import { basePalette, lightPalette, softPalette } from "./palettes";
+import {
+	basePalette,
+	lightPalette,
+	mochaPalette,
+	softPalette,
+} from "./palettes";
 
 const iconFilenames = await readdir("icons");
 
@@ -95,6 +100,7 @@ await Promise.all([
 			return new TinyColor(color).mix("#ff4400", 7).toHexString();
 		}),
 	),
+	generateIconVariant(IconVariant.Mocha, mochaPalette),
 ]);
 
 await createThemeFiles();

@@ -10,6 +10,7 @@ const colors = {
 	light: { background: "#FBFDFF", foreground: "#000000" },
 	soft: { background: "#1C2029", foreground: "#DFDFED" },
 	warm: { background: "#121212", foreground: "#EDE3DF" },
+	mocha: { background: "#1E1E2E", foreground: "#CDD6F4" },
 } satisfies Record<IconVariant, { background: string; foreground: string }>;
 
 try {

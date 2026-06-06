@@ -104,6 +104,11 @@
 				"id": "charmed-warm",
 				"label": "Charmed Warm",
 				"path": "./dist/themes/warm/theme.json"
+			},
+			{
+				"id": "charmed-mocha",
+				"label": "Charmed Mocha",
+				"path": "./dist/themes/mocha/theme.json"
 			}
 		]
 	},

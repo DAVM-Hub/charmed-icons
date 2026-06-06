@@ -97,3 +97,45 @@ export const softPalette: Partial<Palette> = {
 	yellowFolder: "#F9A04D",
 	yellowFolderAlt: "#FFCB8D",
 };
+
+/// keep-sorted
+// Catppuccin Mocha (https://catppuccin.com/palette/). Full remap of every base
+// hue to its nearest Mocha color. Folder highlight ("Alt") tones reuse a real
+// Catppuccin companion where one exists (Lavender/Sky/Maroon/Flamingo/Rosewater)
+// and are a lightened accent only where Catppuccin has no lighter same-hue tone.
+export const mochaPalette: Palette = {
+	blue: "#89b4fa", // Blue
+	blueFolder: "#89b4fa", // Blue
+	blueFolderAlt: "#b4befe", // Lavender
+	darkRed: "#6e3a44", // Maroon mixed toward Crust (no dark red in Catppuccin)
+	darkTeal: "#585b70", // Surface2
+	gray: "#9399b2", // Overlay2
+	grayFolder: "#7f849c", // Overlay1
+	grayFolderAlt: "#bac2de", // Subtext1 (shares base hex with `white`)
+	green: "#a6e3a1", // Green
+	magenta: "#f5c2e7", // Pink
+	magentaFolder: "#f5c2e7", // Pink
+	magentaFolderAlt: "#f2cdcd", // Flamingo
+	nodeFolderAlt: "#c7edc3", // Green, lightened
+	orange: "#fab387", // Peach
+	orangeFolder: "#fab387", // Peach
+	orangeFolderAlt: "#f5e0dc", // Rosewater
+	peach: "#f5e0dc", // Rosewater
+	pink: "#f2cdcd", // Flamingo
+	purple: "#cba6f7", // Mauve
+	purpleFolder: "#cba6f7", // Mauve
+	purpleFolderAlt: "#b4befe", // Lavender
+	red: "#f38ba8", // Red
+	redFolder: "#f38ba8", // Red
+	redFolderAlt: "#eba0ac", // Maroon
+	seafoam: "#94e2d5", // Teal
+	seafoamFolder: "#94e2d5", // Teal
+	seafoamFolderAlt: "#b8ece3", // Teal, lightened
+	teal: "#74c7ec", // Sapphire
+	tealFolder: "#74c7ec", // Sapphire
+	tealFolderAlt: "#89dceb", // Sky
+	white: "#bac2de", // Subtext1
+	yellow: "#f9e2af", // Yellow
+	yellowFolder: "#f9e2af", // Yellow
+	yellowFolderAlt: "#fbeecb", // Yellow, lightened
+};

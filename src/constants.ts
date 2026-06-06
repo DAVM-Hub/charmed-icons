@@ -14,4 +14,5 @@ export enum IconVariant {
 	Light = "light",
 	Soft = "soft",
 	Warm = "warm",
+	Mocha = "mocha",
 }

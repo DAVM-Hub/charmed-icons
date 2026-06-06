@@ -30,6 +30,10 @@
   <summary>🍓 Warm</summary>
   <img src="assets/warm.webp"/>
 </details>
+<details>
+  <summary>☕ Mocha</summary>
+  <img src="assets/mocha.webp"/>
+</details>
 
 ## 🔧 Usage
 
